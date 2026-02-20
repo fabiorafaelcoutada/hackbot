@@ -1,0 +1,6 @@
+#!/bin/bash
+# Placeholder script for launching Gemini Agent
+echo "Launching Gemini Agent..."
+CONFIG_DIR="$(dirname "$0")/../agents/gemini"
+echo "Configuration directory: $CONFIG_DIR"
+# TODO: Add actual launch command here

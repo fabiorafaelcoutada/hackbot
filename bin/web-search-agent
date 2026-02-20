@@ -1,0 +1,4 @@
+#!/bin/bash
+# Helper script for Web Search Researcher Agent
+echo "Displaying Web Search Researcher Configuration..."
+cat "$(dirname "$0")/../agents/web-search-researcher/agent.md"
