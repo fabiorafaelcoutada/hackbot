@@ -155,6 +155,22 @@ class ConfigBuilder:
         if hasattr(args, 'profile'):
             custom_args['enable_profiling'] = args.profile
 
+        # Hardware tool arguments
+        if hasattr(args, 'port'):
+            custom_args['port'] = args.port
+        if hasattr(args, 'baud'):
+            custom_args['baud'] = args.baud
+        if hasattr(args, 'firmware'):
+            custom_args['firmware'] = args.firmware
+        if hasattr(args, 'flash_size'):
+            custom_args['flash_size'] = args.flash_size
+        if hasattr(args, 'command'):
+            custom_args['command'] = args.command
+        if hasattr(args, 'address'):
+            custom_args['address'] = args.address
+        if hasattr(args, 'length'):
+            custom_args['length'] = args.length
+
         return ToolConfig(
             input_paths=input_paths,
             output_format=output_format,

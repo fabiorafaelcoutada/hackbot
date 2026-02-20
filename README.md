@@ -47,6 +47,23 @@ IoTHackBot is a collection of specialized tools and Claude Code skills designed 
 
 ### Hardware & Console Access
 
+- **esp32** - Espressif device tool (ESP32/ESP8266)
+  - Chip information
+  - Firmware dumping/flashing
+  - Flash erasing
+  - Uses esptool.py
+
+- **stm32** - STM32 device tool
+  - Supports ST-Link and UART
+  - Firmware dumping/flashing
+  - Uses st-flash or stm32loader
+
+- **nrf52** - Nordic nRF52 device tool
+  - Chip information
+  - Firmware dumping/flashing
+  - Device recovery (unlock)
+  - Uses nrfjprog
+
 - **picocom** (skill) - IoT UART console interaction for hardware testing
   - Bootloader manipulation
   - Shell enumeration
@@ -131,6 +148,21 @@ ffind firmware.bin
 
 # Extract filesystems (requires sudo)
 sudo ffind firmware.bin -e
+```
+
+#### Hardware Tools
+```bash
+# ESP32: Get chip info
+esp32 info
+
+# ESP32: Dump firmware
+esp32 dump --firmware backup.bin --flash-size 4MB
+
+# STM32: Flash firmware
+stm32 flash --firmware firmware.bin --address 0x08000000
+
+# nRF52: Recover/Unlock device
+nrf52 recover
 ```
 
 ### Claude Code Plugin
