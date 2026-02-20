@@ -1,0 +1,6 @@
+#!/bin/bash
+# Placeholder script for launching Claude Agent
+echo "Launching Claude Agent..."
+CONFIG_DIR="$(dirname "$0")/../agents/claude"
+echo "Configuration directory: $CONFIG_DIR"
+# TODO: Add actual launch command here, e.g., claude --config $CONFIG_DIR/config.yaml

@@ -1,0 +1,6 @@
+#!/bin/bash
+# Placeholder script for launching Codex Agent
+echo "Launching Codex Agent..."
+CONFIG_DIR="$(dirname "$0")/../agents/codex"
+echo "Configuration directory: $CONFIG_DIR"
+# TODO: Add actual launch command here
